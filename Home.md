@@ -10,4 +10,4 @@ https://pimylifeup.com/raspberry-pi-mysql-phpmyadmin/
 
 https://dev.mysql.com/downloads/connector/python/
 
-ó pip install mysql-connector-python (puede causar problemas)
+ó `pip install mysql-connector-python` (puede causar problemas)
