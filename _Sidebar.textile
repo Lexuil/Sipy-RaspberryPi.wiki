@@ -1,0 +1,7 @@
+* "Inicio":https://github.com/Lexuil/Sipy-RaspberryPi/wiki
+
+* Software necesario
+** "Apache 2":https://github.com/Lexuil/Sipy-RaspberryPi/wiki/Apache-2
+** "MySQL server":https://github.com/Lexuil/Sipy-RaspberryPi/wiki/MySQL-server
+** "MySQL para python":https://github.com/Lexuil/Sipy-RaspberryPi/wiki/MySQL-Connector-(Libreria-de-python)
+
