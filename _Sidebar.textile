@@ -5,3 +5,14 @@
 ** "MySQL server":https://github.com/Lexuil/Sipy-RaspberryPi/wiki/MySQL-server
 ** "MySQL para python":https://github.com/Lexuil/Sipy-RaspberryPi/wiki/MySQL-Connector-(Libreria-de-python)
 
+* Hacer el servidor online
+** Abrir puertos
+** Dns dinamico
+
+* Código de python
+** Cgi
+** MySQL
+
+* Sipy
+** Codigo
+** Callback
