@@ -16,3 +16,12 @@
 
 ``sudo mysql_secure_installation``
 
+6. Para crear un usuario y darle privilegios:
+``GRANT ALL PRIVILEGES ON mydb.table TO 'username'@'localhost' IDENTIFIED BY 'password';``
+
+Para cambiar:
+- mydb: Nombre de la base de datos(* para todas)
+- table: Nombre de la tabla(* para todas)
+- username: Nombre de usuario
+- localhost: (% para todos)
+- password: Contraseña
