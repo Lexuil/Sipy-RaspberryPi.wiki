@@ -1,13 +1,15 @@
-### Instalar remote.it:
+# Sipy-RaspberryPi
 
-[Instalar remote.it](https://remot3it.zendesk.com/hc/en-us/articles/115006015367-Installing-the-remot3-it-weavedconnectd-daemon-on-your-Raspberry-Pi)
+Esta es una prueba de la tarjeta [Sipy](https://pycom.io/product/sipy/) de [Pycom](https://pycom.io/). A modo de introducción para esta tarjeta y la tecnología [Sigfox](https://www.sigfox.com/en).
 
-### Instalar apache2, mysql server:
+Se envía un mensaje a través de la tarjeta. Luego, con un callback, se envía a un servidor sostenido por una Raspberry pi.
 
-https://pimylifeup.com/raspberry-pi-mysql-phpmyadmin/
+El hardware usado es:
+- Sipy
+- Raspberry Pi 3 B+
 
-### Instalar python mysql-connector:
-
-https://dev.mysql.com/downloads/connector/python/
-
-ó `pip install mysql-connector-python` (puede causar problemas)
+El sofware usado es:
+- MicroPython
+- Python
+- Apache 2
+- MySql
