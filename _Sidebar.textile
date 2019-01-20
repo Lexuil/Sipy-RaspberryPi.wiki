@@ -7,7 +7,7 @@
 
 * Hacer el servidor online
 ** "Abrir puertos":https://github.com/Lexuil/Sipy-RaspberryPi/wiki/Abrir-puertos
-** Dns dinamico
+** "Dns dinamico":https://github.com/Lexuil/Sipy-RaspberryPi/wiki/DNS-Dinamico
 
 * Código de python
 ** Cgi
